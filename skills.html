@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skills</title>
+    <!-- tailwind cdn -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- Google font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap"
+        rel="stylesheet">
+    <style>
+        * {
+            font-family: "Josefin Sans", sans-serif;
+        }
+    </style>
+</head>
+
+<body>
+     <header class="fixed w-full top-0 bg-yellow-400 z-50 shadow-md">
+    <div class="max-w-7xl mx-auto flex items-center justify-between px-6 py-4">
+      <!-- Logo -->
+      <div class="text-2xl font-extrabold"></div>
+
+      <!-- Nav -->
+      <nav class="hidden md:flex space-x-8 text-white text-2xl">
+        <a href="./index.html" class="hover:text-yellow-400 hover:border-b-2 border-yellow-400 pb-1">Home</a>
+        <a href="#" class="hover:text-yellow-400 hover:border-b-2 border-yellow-400 pb-1">About</a>
+        <a href="#" class="hover:text-yellow-400 hover:border-b-2 border-yellow-400 pb-1">Skills</a>
+        <a href="#" class="hover:text-yellow-400 hover:border-b-2 border-yellow-400 pb-1">Projects</a>
+        <a href="#" class="hover:text-yellow-400 hover:border-b-2 border-yellow-400 pb-1">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+    <!-- Resume Section -->
+    <section id="resume" class="bg-black text-white py-20">
+        <div class="max-w-7xl mx-auto px-6">
+
+            <!-- Heading -->
+            <div class="text-center mb-12 relative">
+                <h2 class="text-4xl md:text-5xl font-extrabold relative z-10">
+                <span class="text-yellow-400">Education</span>
+                </h2>
+                <span
+                    class="absolute -z-10 text-8xl font-extrabold opacity-10 text-gray-500 top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2">
+                    Resume
+                </span>
+                <p class="mt-4 text-gray-400 max-w-2xl mx-auto">
+                    A quick snapshot of my education and experience.
+                </p>
+            </div>
+
+            <!-- Cards Grid -->
+            <div class="grid md:grid-cols-2 gap-8">
+
+                <!-- Card 1 -->
+                <article class="bg-[#171717] rounded-xl p-8 shadow-lg">
+                    <p class="text-yellow-400 font-extrabold tracking-wide text-xl">2025 – Present</p>
+                    <h3 class="mt-3 text-2xl md:text-3xl font-semibold">Web Development Intern</h3>
+                    <p class="mt-2 uppercase tracking-widest text-sm text-gray-400">Lukinar Technolab</p>
+                    <p class="mt-5 text-gray-300 leading-relaxed">
+                        Working on responsive, user-friendly websites using HTML, CSS, JavaScript,
+                        Bootstrap, and Tailwind CSS. Collaborating with the team, fixing UI bugs,
+                        and improving performance and accessibility across devices.
+                    </p>
+                </article>
+
+                <!-- Card 2 -->
+                <article class="bg-[#171717] rounded-xl p-8 shadow-lg">
+                    <p class="text-yellow-400 font-extrabold tracking-wide text-xl">2022 – 2025</p>
+                    <h3 class="mt-3 text-2xl md:text-3xl font-semibold">Bachelor of Computer Applications (BCA)</h3>
+                    <p class="mt-2 uppercase tracking-widest text-sm text-gray-400">[Your College Name]</p>
+                    <p class="mt-5 text-gray-300 leading-relaxed">
+                        Built a strong foundation in programming, databases, and web technologies.
+                        Completed projects in front-end development and UI design focusing on clean,
+                        reusable components and best practices.
+                    </p>
+                </article>
+
+                <!-- Card 3 -->
+                <article class="bg-[#171717] rounded-xl p-8 shadow-lg">
+                    <p class="text-yellow-400 font-extrabold tracking-wide text-xl">2024 – 2025</p>
+                    <h3 class="mt-3 text-2xl md:text-3xl font-semibold">Frontend Projects (Freelance)</h3>
+                    <p class="mt-2 uppercase tracking-widest text-sm text-gray-400">Self-Initiated & Client Work</p>
+                    <p class="mt-5 text-gray-300 leading-relaxed">
+                        Delivered portfolio sites, landing pages, and mini web apps. Implemented
+                        responsive layouts, animations, and accessibility features using Tailwind and
+                        Bootstrap. Deployed projects and handled basic SEO.
+                    </p>
+                </article>
+
+                <!-- Card 4 -->
+                <article class="bg-[#171717] rounded-xl p-8 shadow-lg">
+                    <p class="text-yellow-400 font-extrabold tracking-wide text-xl">2023 – 2024</p>
+                    <h3 class="mt-3 text-2xl md:text-3xl font-semibold">Certificates & Workshops</h3>
+                    <p class="mt-2 uppercase tracking-widest text-sm text-gray-400">Frontend & UI</p>
+                    <ul class="mt-5 text-gray-300 leading-relaxed list-disc list-inside space-y-1">
+                        <li>Responsive Web Design – Tailwind CSS</li>
+                        <li>JavaScript Essentials & DOM Manipulation</li>
+                        <li>Git/GitHub for Collaboration</li>
+                    </ul>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+</body>
+
+</html>
