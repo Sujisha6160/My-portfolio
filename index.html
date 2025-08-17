@@ -20,6 +20,9 @@
     * {
       font-family: "Josefin Sans", sans-serif;
     }
+    html{
+      scroll-behavior: smooth;
+    }
   </style>
 </head>
 
@@ -33,10 +36,11 @@
       <!-- Nav -->
       <nav class="hidden md:flex space-x-8 text-white text-2xl">
         <a href="#" class="hover:text-yellow-400 hover:border-b-2 border-yellow-400 pb-1">Home</a>
-        <a href="#" class="hover:text-yellow-400 hover:border-b-2 border-yellow-400 pb-1">About</a>
-        <a href="#" class="hover:text-yellow-400 hover:border-b-2 border-yellow-400 pb-1">Skills</a>
-        <a href="#" class="hover:text-yellow-400 hover:border-b-2 border-yellow-400 pb-1">Projects</a>
-        <a href="#" class="hover:text-yellow-400 hover:border-b-2 border-yellow-400 pb-1">Contact</a>
+        <a href="#about" class="hover:text-yellow-400 hover:border-b-2 border-yellow-400 pb-1">About</a>
+        <a href="#skills" class="hover:text-yellow-400 hover:border-b-2 border-yellow-400 pb-1">Skills</a>
+        <a href="#resume" class="hover:text-yellow-400 hover:border-b-2 border-yellow-400 pb-1">Education</a>
+        <a href="#project" class="hover:text-yellow-400 hover:border-b-2 border-yellow-400 pb-1">Projects</a>
+        <a href="#contact" class="hover:text-yellow-400 hover:border-b-2 border-yellow-400 pb-1">Contact</a>
       </nav>
     </div>
   </header>
@@ -240,7 +244,7 @@
   </section>
 
   <!-- Projects Section -->
-  <section class="py-16 bg-black text-white">
+  <section id="project" class="py-16 bg-black text-white">
     <div class="max-w-7xl mx-auto px-6">
       <!-- Heading -->
       <div class="text-center mb-12">
@@ -302,7 +306,7 @@
     </a>
   </section>
   <!-- Footer -->
-  <footer class="bg-black text-white py-12">
+  <footer id="contact" class="bg-black text-white py-12">
     <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-9">
 
       <!-- About -->
@@ -371,6 +375,14 @@
     <!-- Copyright -->
     <div class="mt-12 text-center text-sm text-white hover:text-yellow-500 transition">
       © 2025 Sujisha Sureshbabu | All rights reserved
+    </div>
+     <div>
+      <a href="#">
+        <button
+          class="fixed bottom-4 right-4 p-2 border border-yellow-400 text-yellow-400 hover:bg-black hover:text-white rounded-sm">
+          <i class="fa-solid fa-angles-up text-lg"></i>
+        </button>
+      </a>
     </div>
   </footer>
 
