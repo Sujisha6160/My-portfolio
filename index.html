@@ -20,39 +20,49 @@
     * {
       font-family: "Josefin Sans", sans-serif;
     }
-    html{
+
+    html {
       scroll-behavior: smooth;
     }
   </style>
 </head>
 
 <body class="bg-black text-white ">
-  <!-- Navbar -->
-  <header class="fixed w-full top-0 bg-black z-50 shadow-md">
-    <div class="max-w-7xl mx-auto flex items-center justify-between px-6 py-4">
-      <!-- Logo -->
-      <div class="text-2xl font-extrabold"> Sujisha</div>
+  <header class="bg-black  ">
+  <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between px-6 py-4">
 
-      <!-- Nav -->
-      <nav class="hidden md:flex space-x-8 text-white text-2xl">
-        <a href="#" class="hover:text-yellow-400 hover:border-b-2 border-yellow-400 pb-1">Home</a>
-        <a href="#about" class="hover:text-yellow-400 hover:border-b-2 border-yellow-400 pb-1">About</a>
-        <a href="#skills" class="hover:text-yellow-400 hover:border-b-2 border-yellow-400 pb-1">Skills</a>
-        <a href="#resume" class="hover:text-yellow-400 hover:border-b-2 border-yellow-400 pb-1">Education</a>
-        <a href="#project" class="hover:text-yellow-400 hover:border-b-2 border-yellow-400 pb-1">Projects</a>
-        <a href="#contact" class="hover:text-yellow-400 hover:border-b-2 border-yellow-400 pb-1">Contact</a>
-      </nav>
+    <div class="font-bold leading-tight">
+      <span class="text-white text-4xl"><span class="text-yellow-500 text-4xl">S</span >UJISHA</span><br />
+      <span class="text-md text-gray-400 ml-2">PORTFOLIO</span>
     </div>
-  </header>
-  <!-- hero section -->
+
+    <input type="checkbox" id="menu-toggle" class="hidden peer" />
+    <label for="menu-toggle" class="block md:hidden cursor-pointer">
+      <i class="fa-solid fa-bars text-3xl"></i>
+    </label>
+
+    <nav class="w-full md:w-auto mt-4 md:mt-0 hidden peer-checked:block md:block">
+      <ul class="flex flex-col md:flex-row gap-4 md:gap-10 font-medium text-lg items-center">
+        <li class="hover:text-yellow-500"><a href="#home">HOME</a></li>
+        <li class="hover:text-yellow-500"><a href="#about">ABOUT</a></li>
+        <li class="hover:text-yellow-500"><a href="#skills">SKILLS</a></li>
+        <li class="hover:text-yellow-500"><a href="#resume">EDUCATION</a></li>
+        <li class="hover:text-yellow-500"><a href="#project">PROJECTS</a></li>
+        <li class="hover:text-yellow-500"><a href="#contact">CONTACT</a></li>
+      </ul>
+    </nav>
+
+  </div>
+</header>
+
   <section class="pt-32 pb-20 bg-black">
     <div class="max-w-7xl mx-auto px-6 flex flex-col-reverse lg:flex-row items-center justify-center">
 
-      <!-- Left content -->
       <div class="flex-1 text-center lg:text-left space-y-6">
         <p class="text-yellow-400 font-semibold">HELLO!</p>
         <h1 class="text-5xl md:text-6xl font-extrabold leading-tight">
           I'm <br><span class="text-yellow-400">Sujisha Sureshbabu</span>
+          <h2 class="text-5xl text-gray-400">MEARN Full Stack Developer</h2>
         </h1>
         <p class="text-2xl">I’m currently working as an Intern at Luminar Technolab, where I’m gaining hands-on
           experience in web development and design. My skills include HTML, CSS, JavaScript, Bootstrap, and Tailwind
@@ -191,76 +201,39 @@
       <!-- Cards Grid -->
       <div class="grid md:grid-cols-2 gap-8">
 
-        <!-- Card 1 -->
         <article class="bg-[#171717] rounded-xl p-8 shadow-lg">
           <p class="text-yellow-400 font-extrabold tracking-wide text-xl">2025 – Present</p>
           <h3 class="mt-3 text-2xl md:text-3xl font-semibold">Web Development Intern</h3>
           <p class="mt-2 uppercase tracking-widest text-sm text-white">Luminar Technolab</p>
-          <p class="mt-5 text-white leading-relaxed">
-            Working on responsive, user-friendly websites using HTML, CSS, JavaScript,
-            Bootstrap, and Tailwind CSS. Collaborating with the team, fixing UI bugs,
-            and improving performance and accessibility across devices.
-          </p>
         </article>
 
-        <!-- Card 2 -->
         <article class="bg-[#171717] rounded-xl p-8 shadow-lg">
           <p class="text-yellow-400 font-extrabold tracking-wide text-xl">2022 – 2025</p>
           <h3 class="mt-3 text-2xl md:text-3xl font-semibold">Bachelor of Computer Applications (BCA)</h3>
           <p class="mt-2 uppercase tracking-widest text-sm text-white">[ Dr. John Mathai Centre ]</p>
-          <p class="mt-5 text-white leading-relaxed">
-            Built a strong foundation in programming, databases, and web technologies.
-            Completed projects in front-end development and UI design focusing on clean,
-            reusable components and best practices.
-          </p>
-        </article>
-
-        <!-- Card 3 -->
-        <article class="bg-[#171717] rounded-xl p-8 shadow-lg">
-          <p class="text-yellow-400 font-extrabold tracking-wide text-xl">2020 – 2022</p>
-          <h3 class="mt-3 text-2xl md:text-3xl font-semibold"></h3>
-          <p class="mt-2 uppercase tracking-widest text-sm text-white">Higher</p>
-          <p class="mt-5 text-white leading-relaxed">
-            Delivered portfolio sites, landing pages, and mini web apps. Implemented
-            responsive layouts, animations, and accessibility features using Tailwind and
-            Bootstrap. Deployed projects and handled basic SEO.
-          </p>
-        </article>
-
-        <!-- Card 4 -->
-        <article class="bg-[#171717] rounded-xl p-8 shadow-lg">
-          <p class="text-yellow-400 font-extrabold tracking-wide text-xl">2023 – 2024</p>
-          <h3 class="mt-3 text-2xl md:text-3xl font-semibold">Certificates & Workshops</h3>
-          <p class="mt-2 uppercase tracking-widest text-sm text-white">Frontend & UI</p>
-          <ul class="mt-5 text-white leading-relaxed list-disc list-inside space-y-1">
-            <li>Responsive Web Design – Tailwind CSS</li>
-            <li>JavaScript Essentials & DOM Manipulation</li>
-            <li>Git/GitHub for Collaboration</li>
-          </ul>
         </article>
 
       </div>
     </div>
   </section>
 
-  <!-- Projects Section -->
   <section id="project" class="py-16 bg-black text-white">
     <div class="max-w-7xl mx-auto px-6">
-      <!-- Heading -->
       <div class="text-center mb-12">
         <h2 class="text-4xl font-bold">My <span class="text-yellow-400">Projects</span></h2>
         <p class="text-white mt-2">Some of my recent works showcasing design and development skills.</p>
       </div>
 
-      <!-- Cards Grid -->
       <div class="grid md:grid-cols-3 gap-8">
 
-        <!-- Card 1 -->
         <div
           class="bg-black-900 rounded-2xl shadow-lg overflow-hidden border border-yellow-400 hover:scale-105 transition-transform duration-300">
-          <img src="./media/Screenshot (35).png" alt="Vision AI/ML" class="w-full h-48 ">
+          <img src="./media/Screenshot (35).png" alt="Island Cloud" class="w-full h-48 ">
           <div class="p-6">
-            <h3 class="text-xl font-semibold mb-2">Island Cloud - <span class="text-yellow-400">Python</span></h3>
+            <h3 class="text-xl font-semibold mb-2">Island Cloud <a href="http://127.0.0.1:8000/user/uhome"> <button
+                  class="px-6 py-2 text-xl font-semibold border-2 border-yellow-400 rounded-2xl text-white   transition duration-300">
+                  Live Demo</span>
+                </button></a></h3>
             <p class="text-white">Island Cloud is a responsive web application designed to showcase resort destinations,
               services, and experiences with a clean and elegant interface. The project emphasizes user-friendly
               navigation, high-quality visuals, and accessibility, making it easy for users to explore accommodation,
@@ -268,12 +241,14 @@
           </div>
         </div>
 
-        <!-- Card 2 -->
         <div
           class="bg-black-900 rounded-2xl shadow-lg overflow-hidden border border-yellow-400 hover:scale-105 transition-transform duration-300">
           <img src="./media/gymm.png" alt="Fitness Website" class="w-full h-48">
           <div class="p-6">
-            <h3 class="text-xl font-semibold mb-2">Fitness Website - <span class="text-yellow-400">Tailwind</span></h3>
+            <h3 class="text-xl font-semibold mb-2">Fitness Website <a href="http://127.0.0.1:5502/index.html"> <button
+                  class="px-6 py-2 text-xl font-semibold border-2 border-yellow-400 rounded-2xl text-white   transition duration-300">
+                  Live Demo</span>
+                </button></a></h3>
             <p class="text-white">This project is a fitness website built with Tailwind CSS, focusing on a sleek and
               user-friendly design. It showcases gym programs, trainer profiles, workout schedules, and fitness blogs to
               keep users engaged. The website adapts seamlessly to all devices, ensuring a smooth experience for both
@@ -281,12 +256,14 @@
           </div>
         </div>
 
-        <!-- Card 3 (View More) -->
         <div
           class="bg-black-900 rounded-2xl shadow-lg overflow-hidden border border-yellow-400 hover:scale-105 transition-transform duration-300">
           <img src="./media/Screenshot (41).png" alt="Fitness Website" class="w-full h-48 ">
           <div class="p-6">
-            <h3 class="text-xl font-semibold mb-2">Event management - <span class="text-yellow-400">Bootstrap</span>
+            <h3 class="text-xl font-semibold mb-2">Event management <a href="http://127.0.0.1:5501/index.html"> <button
+                  class="px-6 py-2 text-xl font-semibold border-2 border-yellow-400 rounded-2xl text-white   transition duration-300">
+                  Live Demo</span>
+                </button></a>
             </h3>
             <p class="text-white">I developed an elegant and fully responsive event management website named Royal Rich.
               The website showcases services like weddings, corporate events, and destination planning with a modern
@@ -298,14 +275,8 @@
       </div>
     </div>
 
-    <a href="" class="flex justify-center mt-7">
-      <button
-        class="px-6 py-2 text-xl font-semibold border-2 border-yellow-400 rounded-2xl text-white   transition duration-300">
-        View <span class="text-black-400 ">More</span>
-      </button>
-    </a>
+
   </section>
-  <!-- Footer -->
   <footer id="contact" class="bg-black text-white py-12">
     <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-9">
 
@@ -376,7 +347,7 @@
     <div class="mt-12 text-center text-sm text-white hover:text-yellow-500 transition">
       © 2025 Sujisha Sureshbabu | All rights reserved
     </div>
-     <div>
+    <div>
       <a href="#">
         <button
           class="fixed bottom-4 right-4 p-2 border border-yellow-400 text-yellow-400 hover:bg-black hover:text-white rounded-sm">
